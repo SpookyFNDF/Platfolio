@@ -96,6 +96,7 @@ function draw() {
     if(player.x > 750 && (player.y > 200) && (player.y < 500))
     {
       videoElement.style.display = "flex";
+      video.play();
     }
     else
     {

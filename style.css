@@ -1,6 +1,20 @@
+@font-face {
+  font-family: 'Dogica'; /* Give it any name you want */
+  src: url('dogica.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
 html, body {
   margin: 0;
   padding: 0;
+background: #34e03f;
+background: linear-gradient(0deg, rgba(52, 224, 63, 1) 0%, rgba(99, 99, 99, 1) 55%);
+h1 {
+  text-align: center;
+  color: white;
+  font-family: Dogica;
+}    
+}
 }
 canvas {
   display: block;
