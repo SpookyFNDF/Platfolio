@@ -1,0 +1,19 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+#sketch-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Optional: centers it vertically on the screen */
+}
+#video-container {
+  display: none;
+  left: 450px;
+  top: 1000px;
+  position: absolute;
+}
